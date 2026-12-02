@@ -107,8 +107,14 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - Water Leak Sensor T1: /docs/aqara-studio/product-knowledge/sensors/water-leak-sensor-t1
 - DIN Rail Module (4 Channels) AW110K: /docs/aqara-studio/product-knowledge/controllers/din-rail-module-4-channels-aw110k
 - Valve Controller T1: /docs/aqara-studio/product-knowledge/controllers/valve-controller-t1
+- Wall Switch PR200K: /docs/aqara-studio/product-knowledge/controllers/wall-switch-pr200k
 - Wireless Mini Switch T1: /docs/aqara-studio/product-knowledge/controllers/wireless-mini-switch-t1
+- Wireless Remote Switch H1: /docs/aqara-studio/product-knowledge/controllers/wireless-remote-switch-h1
+- Wireless Remote Switch H1M: /docs/aqara-studio/product-knowledge/controllers/wireless-remote-switch-h1m
 - Panel Hub AX150S: /docs/aqara-studio/product-knowledge/screens/panel-hub-ax150s
+- Panel Hub GX200S: /docs/aqara-studio/product-knowledge/screens/panel-hub-gx200s
+- VRF Controller T1: /docs/aqara-studio/product-knowledge/hvac/vrf-controller-t1
+- Temperature Control Mate T1: /docs/aqara-studio/product-knowledge/hvac/temperature-control-mate-t1
 - Lighting Scene Controller AW100L: /docs/aqara-studio/product-knowledge/lighting/lighting-scene-controller-aw100l
 - Pastel Light Module H1: /docs/aqara-studio/product-knowledge/lighting/pastel-light-module-h1
 - Pastel Light Board H1: /docs/aqara-studio/product-knowledge/lighting/pastel-light-board-h1
