@@ -49,6 +49,7 @@
 - 灯箱: /zh/docs/aqara-studio/device-management/aqara-device-configuration/light-boxes
 - 屏: /zh/docs/aqara-studio/device-management/aqara-device-configuration/screens
 - 自动化: /zh/docs/aqara-studio/automation
+- Classic: /zh/docs/aqara-studio/classic-automation
 - Flow: /zh/docs/aqara-studio/flow/flow-introduction
 - 触发: /zh/docs/aqara-studio/flow/trigger
 - 判断: /zh/docs/aqara-studio/flow/condition

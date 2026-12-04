@@ -104,6 +104,7 @@
                     "id": "aqara-studio/automation"
                 },
                 "items": [
+                  "aqara-studio/classic-automation", 
                     {
                       "type": "category",
                       "label": "Flow",
