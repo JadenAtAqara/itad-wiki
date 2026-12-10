@@ -1,5 +1,5 @@
 const https = require('https');
-const {resolveAiotProxy} = require('../../scripts/aiot-proxy-hosts.cjs');
+const {resolveAiotProxy} = require('../scripts/aiot-proxy-hosts.cjs');
 
 /** Forwards /aiot-proxy/<host>/... to the selected AIOT API host during `npm start`. */
 function aiotDevProxy() {
