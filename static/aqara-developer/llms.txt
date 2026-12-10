@@ -93,7 +93,7 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - Update A Space Name: /docs/aqara-developer/aiot-api/update-space-name
 - Device: /docs/aqara-developer/aiot-api/device
 - List Device Types: /docs/aqara-developer/aiot-api/get-device-types
-- List Devices: /docs/aqara-developer/aiot-api/get-devices
+- Query Device Information List: /docs/aqara-developer/aiot-api/get-devices
 - Query Device Model Definition: /docs/aqara-developer/aiot-api/get-device-definitions
 - Control Devices by Traits: /docs/aqara-developer/aiot-api/execute-device-trait
 - Query Trait Values: /docs/aqara-developer/aiot-api/get-trait-values
