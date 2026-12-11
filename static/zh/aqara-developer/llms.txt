@@ -93,7 +93,7 @@
 - 修改空间名称: /zh/docs/aqara-developer/aiot-api/update-space-name
 - Device: /zh/docs/aqara-developer/aiot-api/device
 - 查询设备类型集合: /zh/docs/aqara-developer/aiot-api/get-device-types
-- 查询设备信息列表: /zh/docs/aqara-developer/aiot-api/get-devices
+- 查设备信息列表: /zh/docs/aqara-developer/aiot-api/get-devices
 - 查询设备模型定义: /zh/docs/aqara-developer/aiot-api/get-device-definitions
 - 通过 Trait 控制设备: /zh/docs/aqara-developer/aiot-api/execute-device-trait
 - 查询 Trait 值: /zh/docs/aqara-developer/aiot-api/get-trait-values
