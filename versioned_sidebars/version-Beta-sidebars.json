@@ -11,6 +11,7 @@
         "aqara-studio/overview/features"
       ]
     },
+    "aqara-studio/board-management",
     {
       "type": "category",
       "label": "Deployment",
@@ -78,6 +79,7 @@
                   "items": [
                     "aqara-studio/device-management/basic-information",
                     "aqara-studio/device-management/firmware-upgrade",
+                    "aqara-studio/device-management/gateway-replacement",
                     "aqara-studio/device-management/point-information",
                     "aqara-studio/device-management/commands",
                     "aqara-studio/device-management/history",
@@ -91,7 +93,8 @@
                       "items": [
                         "aqara-studio/device-management/aqara-device-configuration/lights",
                         "aqara-studio/device-management/aqara-device-configuration/light-boxes",
-                        "aqara-studio/device-management/aqara-device-configuration/screens"
+                        "aqara-studio/device-management/aqara-device-configuration/screens",
+                        "aqara-studio/device-management/aqara-device-configuration/cameras"
                       ]
                     }
                   ]
@@ -238,6 +241,7 @@
         "aqara-studio/product-knowledge/gateways/hub-ax200m",
         "aqara-studio/product-knowledge/gateways/hub-m3-pro",
         "aqara-studio/product-knowledge/gateways/hub-m100-pro",
+        "aqara-studio/product-knowledge/gateways/hub-m200-pro",
         "aqara-studio/product-knowledge/gateways/edge-box-gx500m"
       ]
     },
