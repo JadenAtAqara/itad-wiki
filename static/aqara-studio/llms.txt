@@ -16,6 +16,7 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - Core Concepts: /docs/aqara-studio/overview/core-concepts
 - Compatible Aqara Devices: /docs/aqara-studio/overview/compatible-aqara-devices
 - M300 Features: /docs/aqara-studio/overview/features
+- Board Management: /docs/aqara-studio/board-management
 - Edge-Deployed Model: /docs/aqara-studio/deployment/edge-deployed-model
 - Hub-integrated Model: /docs/aqara-studio/deployment/hub-integrated-model
 - Space Management: /docs/aqara-studio/space
@@ -42,12 +43,14 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - Data Export by MQTT: /docs/aqara-studio/data-export-by-mqtt
 - View and Edit Basic Information: /docs/aqara-studio/device-management/basic-information
 - Firmware Upgrade: /docs/aqara-studio/device-management/firmware-upgrade
+- Gateway Replacement: /docs/aqara-studio/device-management/gateway-replacement
 - View and Control Function Points (Traits): /docs/aqara-studio/device-management/point-information
 - Control Devices By Commands: /docs/aqara-studio/device-management/commands
 - Display History: /docs/aqara-studio/device-management/history
 - Lights: /docs/aqara-studio/device-management/aqara-device-configuration/lights
 - Light Boxes: /docs/aqara-studio/device-management/aqara-device-configuration/light-boxes
 - Screens: /docs/aqara-studio/device-management/aqara-device-configuration/screens
+- Cameras: /docs/aqara-studio/device-management/aqara-device-configuration/cameras
 - Automation: /docs/aqara-studio/automation
 - Classic: /docs/aqara-studio/classic-automation
 - Flow: /docs/aqara-studio/flow/flow-introduction
@@ -97,6 +100,7 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - Hub AX200M: /docs/aqara-studio/product-knowledge/gateways/hub-ax200m
 - Hub M3 Pro: /docs/aqara-studio/product-knowledge/gateways/hub-m3-pro
 - Hub M100 Pro: /docs/aqara-studio/product-knowledge/gateways/hub-m100-pro
+- Hub M200 Pro: /docs/aqara-studio/product-knowledge/gateways/hub-m200-pro
 - Edge Box GX500M: /docs/aqara-studio/product-knowledge/gateways/edge-box-gx500m
 - Door and Window Sensor T1: /docs/aqara-studio/product-knowledge/sensors/door-and-window-sensor-t1
 - Presence Multi-Sensor FP300: /docs/aqara-studio/product-knowledge/sensors/presence-multi-sensor-fp300
