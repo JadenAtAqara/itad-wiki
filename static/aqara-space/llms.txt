@@ -1,0 +1,14 @@
+# Aqara Space
+> Aqara Space documentation for installer deployment, device onboarding, and delivery acceptance.
+
+Resolve site-relative links against this index's origin. Copy llms.txt on the page supplies absolute URLs for the current site.
+
+## Recommended starting points
+- Overview: /docs/aqara-space/overview
+- Space App User Guide: /docs/aqara-space/user-guide
+
+## All sidebar-listed docs
+- DIA Toolchain User Journey: /docs/aqara-builder/dia-toolchain-user-journey
+- Overview: /docs/aqara-space/overview
+- Space App User Guide: /docs/aqara-space/user-guide
+

@@ -10,6 +10,8 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 ## Product indexes
 - Aqara Studio: /aqara-studio/llms.txt
 - Aqara Developer: /aqara-developer/llms.txt
+- Aqara Builder: /aqara-builder/llms.txt
+- Aqara Space: /aqara-space/llms.txt
 - Aqara Life: /aqara-life/llms.txt
 - Aqara OpenLink: /aqara-openlink/llms.txt
 
@@ -18,6 +20,12 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - AI Native Architecture: /docs/aqara-studio/overview/ai-native-architecture
 - Overview: /docs/aqara-developer/introduction
 - Introduction: /docs/aqara-developer/data-export-api/introduction
+- DIA Toolchain User Journey: /docs/aqara-builder/dia-toolchain-user-journey
+- Builder Overview: /docs/aqara-builder/overview
+- DIA Toolchain User Journey: /docs/aqara-builder/dia-toolchain-user-journey
+- Overview: /docs/aqara-space/overview
+- DIA Toolchain User Journey: /docs/aqara-builder/dia-toolchain-user-journey
 - Overview: /docs/aqara-life/overview
-- Feature Overview: /docs/aqara-life/feature-overview
+- Overview: /docs/aqara-openlink/overview
+- Aqara Empowerment Communication Protocol: /docs/aqara-openlink/aqara-empowerment-communication-protocol
 

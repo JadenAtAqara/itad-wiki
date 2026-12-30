@@ -1,0 +1,14 @@
+# Aqara Space
+> 面向 Aqara Space 的文档索引，覆盖实施部署、设备入网和交付验收。
+
+链接以当前索引所在站点为基准；页面的“复制 llms.txt”会补齐当前站点地址。
+
+## 推荐优先阅读
+- 概览: /zh/docs/aqara-space/overview
+- Space App 操作指南: /zh/docs/aqara-space/user-guide
+
+## 侧边栏收录的全部文档
+- DIA 工具链用户旅程: /zh/docs/aqara-builder/dia-toolchain-user-journey
+- 概览: /zh/docs/aqara-space/overview
+- Space App 操作指南: /zh/docs/aqara-space/user-guide
+

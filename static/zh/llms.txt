@@ -10,6 +10,8 @@
 ## 产品索引
 - Aqara Studio: /zh/aqara-studio/llms.txt
 - Aqara Developer: /zh/aqara-developer/llms.txt
+- Aqara Builder: /zh/aqara-builder/llms.txt
+- Aqara Space: /zh/aqara-space/llms.txt
 - Aqara Life: /zh/aqara-life/llms.txt
 - Aqara OpenLink: /zh/aqara-openlink/llms.txt
 
@@ -18,6 +20,12 @@
 - AI 原生架构: /zh/docs/aqara-studio/overview/ai-native-architecture
 - 概览: /zh/docs/aqara-developer/introduction
 - 简介: /zh/docs/aqara-developer/data-export-api/introduction
+- DIA 工具链用户旅程: /zh/docs/aqara-builder/dia-toolchain-user-journey
+- Builder 概述: /zh/docs/aqara-builder/overview
+- DIA 工具链用户旅程: /zh/docs/aqara-builder/dia-toolchain-user-journey
+- 概览: /zh/docs/aqara-space/overview
+- DIA 工具链用户旅程: /zh/docs/aqara-builder/dia-toolchain-user-journey
 - 概览: /zh/docs/aqara-life/overview
-- 功能介绍: /zh/docs/aqara-life/feature-overview
+- 概览: /zh/docs/aqara-openlink/overview
+- Aqara 赋能通信协议规范: /zh/docs/aqara-openlink/aqara-empowerment-communication-protocol
 

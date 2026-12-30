@@ -7,6 +7,7 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - Overview: /docs/aqara-developer/introduction
 - Introduction: /docs/aqara-developer/aiot-api/introduction
 - Introduction: /docs/aqara-developer/data-export-api/introduction
+- Aqara Data Model Tags: /docs/aqara-developer/aqara-data-model-specification/aqara-data-model-tags
 
 ## All sidebar-listed docs
 - Overview: /docs/aqara-developer/introduction

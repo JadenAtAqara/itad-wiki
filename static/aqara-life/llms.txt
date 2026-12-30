@@ -7,6 +7,7 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - Overview: /docs/aqara-life/overview
 
 ## All sidebar-listed docs
+- DIA Toolchain User Journey: /docs/aqara-builder/dia-toolchain-user-journey
 - Overview: /docs/aqara-life/overview
 - Feature Overview: /docs/aqara-life/feature-overview
 - Life Agent: /docs/aqara-life/life-agent/overview
