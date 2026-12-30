@@ -80,8 +80,8 @@ Resolve site-relative links against this index's origin. Copy llms.txt on the pa
 - Plugin Center: /docs/aqara-studio/plugin-center
 - AIOT Data Migration: /docs/aqara-studio/plugin-center/aiot-data-migration
 - OpenAPI (Gateway) Export Plugin Instruction: /docs/aqara-studio/plugin-center/openapi-gateway-export
-- Developer Guide: /docs/aqara-studio/developer-guide
 - HTTP Push: /docs/aqara-studio/http-push
+- Developer Guide: /docs/aqara-studio/developer-guide
 - Use Aqara Studio Skill in OpenClaw Web UI: /docs/aqara-studio/use-aqara-studio-skill-in-openclaw-web-ui
 - Connect to Aqara Studio MCP Server: /docs/aqara-studio/set-up-mcp-server
 - Matter Bridge: /docs/aqara-studio/matter-bridge
