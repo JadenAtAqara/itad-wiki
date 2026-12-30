@@ -1,0 +1,31 @@
+# Aqara Builder
+> Builder documentation for space planning, device layout, scenes, automations, App dashboards, and deployment.
+
+Resolve site-relative links against this index's origin. Copy llms.txt on the page supplies absolute URLs for the current site.
+
+## Recommended starting points
+- DIA Toolchain User Journey: /docs/aqara-builder/dia-toolchain-user-journey
+- Builder Overview: /docs/aqara-builder/overview
+- Getting Started with Builder: Projects and Agent: /docs/aqara-builder/user-guide/getting-started-with-builder
+- Builder Agent Overview: /docs/aqara-builder/builder-agent/overview
+
+## All sidebar-listed docs
+- DIA Toolchain User Journey: /docs/aqara-builder/dia-toolchain-user-journey
+- Builder Overview: /docs/aqara-builder/overview
+- Getting Started with Builder: Projects and Agent: /docs/aqara-builder/user-guide/getting-started-with-builder
+- Creating Space Plans: Floor Plans, Structures, Saving and Export: /docs/aqara-builder/user-guide/creating-space-plans
+- Placing Smart Devices and Building the Spatial Graph: /docs/aqara-builder/user-guide/placing-smart-devices-and-spatial-graph
+- Designing Scenes and Automations and Validating 3D Effects: /docs/aqara-builder/user-guide/designing-scenes-and-automations
+- Creating and Using App Dashboards: /docs/aqara-builder/user-guide/creating-app-dashboards
+- Linking Studio, Matching Devices and Deploying On Site: /docs/aqara-builder/user-guide/linking-studio-matching-devices-and-deploying
+- Managing Studio, Project Members and Deployed Resources: /docs/aqara-builder/user-guide/managing-studio-and-members
+- Apply for and Perform Remote Access: /docs/aqara-builder/user-guide/applying-for-remote-access
+- Plugins, Assets and Templates: /docs/aqara-builder/user-guide/plugins-assets-and-templates
+- Builder Agent Overview: /docs/aqara-builder/builder-agent/overview
+- Spatial Parsing (Foundation): /docs/aqara-builder/builder-agent/spatial-parsing-foundation
+- Device Recommendation Agent: /docs/aqara-builder/builder-agent/device-recommendation-agent
+- Scene Generation Agent: /docs/aqara-builder/builder-agent/scene-generation-agent
+- Automation Generation Agent: /docs/aqara-builder/builder-agent/automation-generation-agent
+- Scene vs Automation: Key Differences: /docs/aqara-builder/builder-agent/scene-vs-automation-key-differences
+- From Request to Solution: End-to-End Workflow: /docs/aqara-builder/builder-agent/from-request-to-solution-end-to-end-workflow
+
