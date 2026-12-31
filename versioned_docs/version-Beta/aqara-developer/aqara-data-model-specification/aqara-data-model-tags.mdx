@@ -1984,6 +1984,13 @@ Special types: Root, Public. They correspond to the Root Endpoint and Public End
       <td>O</td>
       <td></td>
     </tr>
+    <tr>
+      <td>0x000A</td>
+      <td>Light (Light)</td>
+      <td><a href="#ref_Aqara_Spec_LightBoxManagement">LightBoxManagement</a></td>
+      <td>O</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
@@ -2730,6 +2737,13 @@ AirConditioner and SingleSetpointAC both implement `Output` and `HeaterCooler`; 
       <td>0x0039</td>
       <td>Panel (Panel)</td>
       <td><a href="#ref_Aqara_Spec_ScreenUserInterface">ScreenUserInterface</a></td>
+      <td>O</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>0x0039</td>
+      <td>Panel (Panel)</td>
+      <td><a href="#ref_Aqara_Spec_ZigbeeSubscribe">ZigbeeSubscribe</a></td>
       <td>O</td>
       <td></td>
     </tr>
@@ -22916,6 +22930,12 @@ The client should determine the current controllability and operation stage of t
       <td>O</td>
     </tr>
     <tr>
+      <td>0x529D</td>
+      <td><a href="#ref_AutomaticTravelCalibration">AutomaticTravelCalibration</a></td>
+      <td>Automatic travel calibration after manual calibration</td>
+      <td>O</td>
+    </tr>
+    <tr>
       <td>0x504A</td>
       <td><a href="#ref_MotorMappingExchanged">MotorMappingExchanged</a></td>
       <td>Motor mapping exchanged</td>
@@ -25469,6 +25489,7 @@ This attribute should report the child endpoints currently allocated in the conf
 This Trait indicates the current auto calibration mode state of the device.
 
 `NormalMode` indicates the normal control state; `CalibrationMode` indicates being in the calibration process. When in a calibration-related mode, some regular control behaviors may be restricted.
+This Trait describes the current mode and does not indicate whether the device supports automatic travel calibration after manual calibration is completed; that capability is indicated by [AutomaticTravelCalibration](#ref_AutomaticTravelCalibration).
 
 <table>
   <thead>
@@ -25525,6 +25546,53 @@ This Trait indicates the current auto calibration mode state of the device.
       <td></td>
       <td>0</td>
       <td>RW</td>
+      <td>O</td>
+    </tr>
+  </tbody>
+</table>
+
+#### AutomaticTravelCalibration Trait {#ref_AutomaticTravelCalibration}
+
+This Trait indicates whether the device supports automatic travel calibration after manual calibration is completed. When the device supports this feature, ManualCalibration should also be supported; after CommitManualCalibration succeeds, the device should perform automatic travel calibration.
+This Trait is a capability flag and does not indicate whether automatic calibration is currently in progress; the current calibration mode is indicated by [AutoCalibration](#ref_AutoCalibration).
+
+<table>
+  <thead>
+    <tr>
+      <th>Trait ID</th>
+      <th>Code</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0x529D</td>
+      <td>AutomaticTravelCalibration</td>
+    </tr>
+  </tbody>
+</table>
+
+##### Parameters
+
+<table>
+  <thead>
+    <tr>
+      <th>Parameter ID</th>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Constraint</th>
+      <th>Default</th>
+      <th>Access</th>
+      <th>Conformance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0x0001</td>
+      <td>Present Value</td>
+      <td>boolean</td>
+      <td></td>
+      <td>0</td>
+      <td>R</td>
       <td>O</td>
     </tr>
   </tbody>
@@ -28448,7 +28516,9 @@ If the open/close key calibration records are incomplete, the command should fai
 The device should only process this command in manual calibration mode.
 
 * If the device is not in manual calibration mode: return a "not in manual calibration mode" semantic error.
-* If in manual calibration mode and the open/close temporary records are complete: the device should persist the calibration records, exit manual calibration mode, and update EnhanceMode (clear bit0, set bit1/bit2).
+* If in manual calibration mode and the open/close temporary records are complete: the device should exit manual calibration mode.
+* If the device supports `AutomaticTravelCalibration`: after the command succeeds, the device should perform automatic travel calibration; before automatic calibration is completed, bit0 of EnhanceMode should be 1, indicating that calibration has not yet finished.
+* If the device does not support `AutomaticTravelCalibration`: the device should persist the calibration records and update EnhanceMode (clear bit0, set bit1/bit2).
 * If the temporary records are incomplete: the device should return a "missing calibration records" semantic error, and should not persist the temporary records; it should exit manual calibration mode and clear bit0 to ensure a predictable state.
 
 This Command has no parameters.
@@ -86733,6 +86803,18 @@ This Function also carries the standby, screensaver and dark screen configuratio
       <td>Icon resource version</td>
       <td>O</td>
     </tr>
+    <tr>
+      <td>0x529E</td>
+      <td><a href="#ref_ScreenShape">ScreenShape</a></td>
+      <td>Screen shape</td>
+      <td>O</td>
+    </tr>
+    <tr>
+      <td>0x529F</td>
+      <td><a href="#ref_ScreenResolution">ScreenResolution</a></td>
+      <td>Screen resolution</td>
+      <td>O</td>
+    </tr>
   </tbody>
 </table>
 
@@ -86794,6 +86876,64 @@ This Function also carries the standby, screensaver and dark screen configuratio
 </table>
 
 ### Data Types
+
+##### ScreenShapeEnum8 Type {#ref_ScreenShapeEnum8}
+
+This enumeration defines the valid values of the Present Value of the ScreenShape Trait.
+
+<table>
+  <thead>
+    <tr>
+      <th>Value</th>
+      <th>Name</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0x00</td>
+      <td>Rectangle</td>
+      <td>Rectangle, including square and rectangular screens</td>
+    </tr>
+    <tr>
+      <td>0x01</td>
+      <td>Round</td>
+      <td>Round screen</td>
+    </tr>
+  </tbody>
+</table>
+
+##### ScreenResolutionStructure Type {#ref_ScreenResolutionStructure}
+
+This structure defines the physical resolution of the screen, with width and height in pixels.
+
+<table>
+  <thead>
+    <tr>
+      <th>Struct Member No.</th>
+      <th>Field Name</th>
+      <th>Type</th>
+      <th>Mandatory</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+      <td>Width</td>
+      <td>uint16</td>
+      <td>M</td>
+      <td>Screen width in pixels.</td>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Height</td>
+      <td>uint16</td>
+      <td>M</td>
+      <td>Screen height in pixels.</td>
+    </tr>
+  </tbody>
+</table>
 
 ##### ScreensaverStyleEnum32 Type {#ref_ScreensaverStyleEnum32}
 
@@ -87506,6 +87646,16 @@ This Zigbee structure is used to identify the target device associated with the 
       <td><a href="#ref_IconResourceVersion">IconResourceVersion</a></td>
       <td>O</td>
     </tr>
+    <tr>
+      <td>0x529E</td>
+      <td><a href="#ref_ScreenShape">ScreenShape</a></td>
+      <td>O</td>
+    </tr>
+    <tr>
+      <td>0x529F</td>
+      <td><a href="#ref_ScreenResolution">ScreenResolution</a></td>
+      <td>O</td>
+    </tr>
   </tbody>
 </table>
 
@@ -87614,6 +87764,98 @@ Indicates whether the screen device supports the Theme Square function. `true` m
       <td></td>
       <td>0</td>
       <td>RW</td>
+      <td>O</td>
+    </tr>
+  </tbody>
+</table>
+
+#### ScreenShape Trait {#ref_ScreenShape}
+
+Indicates the physical shape of the device screen. It can be used to filter and match compatible screen theme packages.
+
+<table>
+  <thead>
+    <tr>
+      <th>Trait ID</th>
+      <th>Code</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0x529E</td>
+      <td>ScreenShape</td>
+    </tr>
+  </tbody>
+</table>
+
+##### Parameters
+
+<table>
+  <thead>
+    <tr>
+      <th>Parameter ID</th>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Constraint</th>
+      <th>Default</th>
+      <th>Access</th>
+      <th>Conformance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0x0001</td>
+      <td>Present Value</td>
+      <td><a href="#ref_ScreenShapeEnum8">ScreenShapeEnum8</a></td>
+      <td>0: Rectangle (including square and rectangular screens); 1: Round (round screen)</td>
+      <td></td>
+      <td>RVW</td>
+      <td>O</td>
+    </tr>
+  </tbody>
+</table>
+
+#### ScreenResolution Trait {#ref_ScreenResolution}
+
+Indicates the physical resolution of the device screen, covering both width and height in pixels. It can be used for UI adaptation, theme package matching, and dimension calculation for image or video rendering.
+
+<table>
+  <thead>
+    <tr>
+      <th>Trait ID</th>
+      <th>Code</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0x529F</td>
+      <td>ScreenResolution</td>
+    </tr>
+  </tbody>
+</table>
+
+##### Parameters
+
+<table>
+  <thead>
+    <tr>
+      <th>Parameter ID</th>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Constraint</th>
+      <th>Default</th>
+      <th>Access</th>
+      <th>Conformance</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0x0001</td>
+      <td>Present Value</td>
+      <td><a href="#ref_ScreenResolutionStructure">ScreenResolutionStructure</a></td>
+      <td></td>
+      <td></td>
+      <td>RV</td>
       <td>O</td>
     </tr>
   </tbody>
